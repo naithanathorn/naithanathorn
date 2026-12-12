@@ -3,11 +3,9 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 
 ## Business Analyst & UXUI Designer
 
-I am passionate about designing digital products that balance user experience, business goals, and system functionality. My experience spans workflow design, requirement analysis, UX/UI design, system planning, and cross-functional collaboration with business, design, and development teams.
+Computer Science graduate (First-Class Honors, KMITL) with hands-on experience connecting business needs, user experience, system logic, and development. My work spans requirement analysis, workflow and process design, UX/UI wireframing and prototyping, usability testing, and working closely with stakeholders, designers, and developers to turn ideas into practical digital products.
 
-I enjoy turning complex ideas and business requirements into structured workflows, intuitive interfaces, and practical solutions that can be developed and used effectively in real-world environments.
-
-I am particularly interested in roles related to Product, Business Analysis, UX/UI, and digital product development, where I can contribute through both system thinking and user-centered problem solving.
+I like breaking down complex requirements and day-to-day workflows into clear flows, usable interfaces, and structured logic that teams can build and use in real work. I am aiming for roles in Business Analysis, Product Ownership, and UX/UI Design where I can combine user-centered thinking with practical system structure.
 
 - 🌍 I'm based in Bangkok, Thailand
 - 🖥️ See my portfolio at [MyPortfolio](http://naithanathorn.notion.site/Hi-there-I-m-Thanathorn-1e9e186960b68095a51ec102117bbd12?source=copy_link)
