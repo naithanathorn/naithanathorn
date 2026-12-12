@@ -1,7 +1,7 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Thanathorn Krirkkawin
 ==============================================================================================================================================
 
-## Business Analyst & UXUI Designer
+## Computer Science Graduate | Interested in Business Analysis, Product & UX/UI
 
 Computer Science graduate (First-Class Honors, KMITL) with hands-on experience connecting business needs, user experience, system logic, and development. My work spans requirement analysis, workflow and process design, UX/UI wireframing and prototyping, usability testing, and working closely with stakeholders, designers, and developers to turn ideas into practical digital products.
 
